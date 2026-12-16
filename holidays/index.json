@@ -1,0 +1,1237 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-16T13:03:29Z",
+ "years": [
+  2026,
+  2027,
+  2028,
+  2029
+ ],
+ "countryCount": 204,
+ "countries": [
+  {
+   "code": "AD",
+   "name": "Andorra",
+   "file": "AD.json",
+   "count": 56
+  },
+  {
+   "code": "AG",
+   "name": "Antigua and Barbuda",
+   "file": "AG.json",
+   "count": 48
+  },
+  {
+   "code": "AI",
+   "name": "Anguilla",
+   "file": "AI.json",
+   "count": 55
+  },
+  {
+   "code": "AL",
+   "name": "Albania",
+   "file": "AL.json",
+   "count": 50
+  },
+  {
+   "code": "AM",
+   "name": "Armenia",
+   "file": "AM.json",
+   "count": 56
+  },
+  {
+   "code": "AO",
+   "name": "Angola",
+   "file": "AO.json",
+   "count": 60
+  },
+  {
+   "code": "AR",
+   "name": "Argentina",
+   "file": "AR.json",
+   "count": 64
+  },
+  {
+   "code": "AT",
+   "name": "Austria",
+   "file": "AT.json",
+   "count": 60
+  },
+  {
+   "code": "AU",
+   "name": "Australia",
+   "file": "AU.json",
+   "count": 26
+  },
+  {
+   "code": "AW",
+   "name": "Aruba",
+   "file": "AW.json",
+   "count": 48
+  },
+  {
+   "code": "AX",
+   "name": "Åland Islands",
+   "file": "AX.json",
+   "count": 64
+  },
+  {
+   "code": "BA",
+   "name": "Bosnia and Herzegovina",
+   "file": "BA.json",
+   "count": 16
+  },
+  {
+   "code": "BB",
+   "name": "Barbados",
+   "file": "BB.json",
+   "count": 48
+  },
+  {
+   "code": "BD",
+   "name": "Bangladesh",
+   "file": "BD.json",
+   "count": 28
+  },
+  {
+   "code": "BE",
+   "name": "Belgium",
+   "file": "BE.json",
+   "count": 56
+  },
+  {
+   "code": "BF",
+   "name": "Burkina Faso",
+   "file": "BF.json",
+   "count": 52
+  },
+  {
+   "code": "BG",
+   "name": "Bulgaria",
+   "file": "BG.json",
+   "count": 56
+  },
+  {
+   "code": "BH",
+   "name": "Bahrain",
+   "file": "BH.json",
+   "count": 20
+  },
+  {
+   "code": "BI",
+   "name": "Burundi",
+   "file": "BI.json",
+   "count": 48
+  },
+  {
+   "code": "BJ",
+   "name": "Benin",
+   "file": "BJ.json",
+   "count": 56
+  },
+  {
+   "code": "BL",
+   "name": "Saint Barthélemy",
+   "file": "BL.json",
+   "count": 48
+  },
+  {
+   "code": "BM",
+   "name": "Bermuda",
+   "file": "BM.json",
+   "count": 39
+  },
+  {
+   "code": "BO",
+   "name": "Bolivia",
+   "file": "BO.json",
+   "count": 48
+  },
+  {
+   "code": "BQ",
+   "name": "Caribbean Netherlands",
+   "file": "BQ.json",
+   "count": 44
+  },
+  {
+   "code": "BR",
+   "name": "Brazil",
+   "file": "BR.json",
+   "count": 56
+  },
+  {
+   "code": "BS",
+   "name": "Bahamas",
+   "file": "BS.json",
+   "count": 42
+  },
+  {
+   "code": "BW",
+   "name": "Botswana",
+   "file": "BW.json",
+   "count": 44
+  },
+  {
+   "code": "BY",
+   "name": "Belarus",
+   "file": "BY.json",
+   "count": 40
+  },
+  {
+   "code": "BZ",
+   "name": "Belize",
+   "file": "BZ.json",
+   "count": 56
+  },
+  {
+   "code": "CA",
+   "name": "Canada",
+   "file": "CA.json",
+   "count": 31
+  },
+  {
+   "code": "CC",
+   "name": "Cocos (Keeling) Islands",
+   "file": "CC.json",
+   "count": 36
+  },
+  {
+   "code": "CD",
+   "name": "DR Congo",
+   "file": "CD.json",
+   "count": 44
+  },
+  {
+   "code": "CF",
+   "name": "Central African Republic",
+   "file": "CF.json",
+   "count": 47
+  },
+  {
+   "code": "CG",
+   "name": "Congo",
+   "file": "CG.json",
+   "count": 44
+  },
+  {
+   "code": "CH",
+   "name": "Switzerland",
+   "file": "CH.json",
+   "count": 16
+  },
+  {
+   "code": "CI",
+   "name": "Ivory Coast",
+   "file": "CI.json",
+   "count": 40
+  },
+  {
+   "code": "CK",
+   "name": "Cook Islands",
+   "file": "CK.json",
+   "count": 44
+  },
+  {
+   "code": "CL",
+   "name": "Chile",
+   "file": "CL.json",
+   "count": 66
+  },
+  {
+   "code": "CM",
+   "name": "Cameroon",
+   "file": "CM.json",
+   "count": 32
+  },
+  {
+   "code": "CN",
+   "name": "China",
+   "file": "CN.json",
+   "count": 24
+  },
+  {
+   "code": "CO",
+   "name": "Colombia",
+   "file": "CO.json",
+   "count": 76
+  },
+  {
+   "code": "CR",
+   "name": "Costa Rica",
+   "file": "CR.json",
+   "count": 44
+  },
+  {
+   "code": "CU",
+   "name": "Cuba",
+   "file": "CU.json",
+   "count": 36
+  },
+  {
+   "code": "CV",
+   "name": "Cape Verde",
+   "file": "CV.json",
+   "count": 36
+  },
+  {
+   "code": "CW",
+   "name": "Curaçao",
+   "file": "CW.json",
+   "count": 56
+  },
+  {
+   "code": "CX",
+   "name": "Christmas Island",
+   "file": "CX.json",
+   "count": 32
+  },
+  {
+   "code": "CY",
+   "name": "Cyprus",
+   "file": "CY.json",
+   "count": 68
+  },
+  {
+   "code": "CZ",
+   "name": "Czechia",
+   "file": "CZ.json",
+   "count": 52
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
+   "file": "DE.json",
+   "count": 36
+  },
+  {
+   "code": "DJ",
+   "name": "Djibouti",
+   "file": "DJ.json",
+   "count": 12
+  },
+  {
+   "code": "DK",
+   "name": "Denmark",
+   "file": "DK.json",
+   "count": 55
+  },
+  {
+   "code": "DM",
+   "name": "Dominica",
+   "file": "DM.json",
+   "count": 48
+  },
+  {
+   "code": "DO",
+   "name": "Dominican Republic",
+   "file": "DO.json",
+   "count": 48
+  },
+  {
+   "code": "DZ",
+   "name": "Algeria",
+   "file": "DZ.json",
+   "count": 20
+  },
+  {
+   "code": "EC",
+   "name": "Ecuador",
+   "file": "EC.json",
+   "count": 41
+  },
+  {
+   "code": "EE",
+   "name": "Estonia",
+   "file": "EE.json",
+   "count": 48
+  },
+  {
+   "code": "EG",
+   "name": "Egypt",
+   "file": "EG.json",
+   "count": 45
+  },
+  {
+   "code": "ER",
+   "name": "Eritrea",
+   "file": "ER.json",
+   "count": 40
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "file": "ES.json",
+   "count": 40
+  },
+  {
+   "code": "ET",
+   "name": "Ethiopia",
+   "file": "ET.json",
+   "count": 40
+  },
+  {
+   "code": "FI",
+   "name": "Finland",
+   "file": "FI.json",
+   "count": 60
+  },
+  {
+   "code": "FK",
+   "name": "Falkland Islands",
+   "file": "FK.json",
+   "count": 44
+  },
+  {
+   "code": "FM",
+   "name": "Micronesia",
+   "file": "FM.json",
+   "count": 32
+  },
+  {
+   "code": "FO",
+   "name": "Faroe Islands",
+   "file": "FO.json",
+   "count": 67
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "file": "FR.json",
+   "count": 44
+  },
+  {
+   "code": "GA",
+   "name": "Gabon",
+   "file": "GA.json",
+   "count": 43
+  },
+  {
+   "code": "GB",
+   "name": "United Kingdom",
+   "file": "GB.json",
+   "count": 20
+  },
+  {
+   "code": "GD",
+   "name": "Grenada",
+   "file": "GD.json",
+   "count": 56
+  },
+  {
+   "code": "GE",
+   "name": "Georgia",
+   "file": "GE.json",
+   "count": 71
+  },
+  {
+   "code": "GF",
+   "name": "French Guiana",
+   "file": "GF.json",
+   "count": 48
+  },
+  {
+   "code": "GG",
+   "name": "Guernsey",
+   "file": "GG.json",
+   "count": 36
+  },
+  {
+   "code": "GH",
+   "name": "Ghana",
+   "file": "GH.json",
+   "count": 44
+  },
+  {
+   "code": "GI",
+   "name": "Gibraltar",
+   "file": "GI.json",
+   "count": 48
+  },
+  {
+   "code": "GL",
+   "name": "Greenland",
+   "file": "GL.json",
+   "count": 64
+  },
+  {
+   "code": "GM",
+   "name": "Gambia",
+   "file": "GM.json",
+   "count": 36
+  },
+  {
+   "code": "GN",
+   "name": "Guinea",
+   "file": "GN.json",
+   "count": 28
+  },
+  {
+   "code": "GP",
+   "name": "Guadeloupe",
+   "file": "GP.json",
+   "count": 48
+  },
+  {
+   "code": "GQ",
+   "name": "Equatorial Guinea",
+   "file": "GQ.json",
+   "count": 40
+  },
+  {
+   "code": "GR",
+   "name": "Greece",
+   "file": "GR.json",
+   "count": 56
+  },
+  {
+   "code": "GT",
+   "name": "Guatemala",
+   "file": "GT.json",
+   "count": 52
+  },
+  {
+   "code": "GW",
+   "name": "Guinea-Bissau",
+   "file": "GW.json",
+   "count": 44
+  },
+  {
+   "code": "GY",
+   "name": "Guyana",
+   "file": "GY.json",
+   "count": 44
+  },
+  {
+   "code": "HK",
+   "name": "Hong Kong",
+   "file": "HK.json",
+   "count": 68
+  },
+  {
+   "code": "HN",
+   "name": "Honduras",
+   "file": "HN.json",
+   "count": 43
+  },
+  {
+   "code": "HR",
+   "name": "Croatia",
+   "file": "HR.json",
+   "count": 56
+  },
+  {
+   "code": "HT",
+   "name": "Haiti",
+   "file": "HT.json",
+   "count": 80
+  },
+  {
+   "code": "HU",
+   "name": "Hungary",
+   "file": "HU.json",
+   "count": 56
+  },
+  {
+   "code": "ID",
+   "name": "Indonesia",
+   "file": "ID.json",
+   "count": 32
+  },
+  {
+   "code": "IE",
+   "name": "Ireland",
+   "file": "IE.json",
+   "count": 44
+  },
+  {
+   "code": "IM",
+   "name": "Isle of Man",
+   "file": "IM.json",
+   "count": 40
+  },
+  {
+   "code": "IQ",
+   "name": "Iraq",
+   "file": "IQ.json",
+   "count": 28
+  },
+  {
+   "code": "IS",
+   "name": "Iceland",
+   "file": "IS.json",
+   "count": 64
+  },
+  {
+   "code": "IT",
+   "name": "Italy",
+   "file": "IT.json",
+   "count": 52
+  },
+  {
+   "code": "JE",
+   "name": "Jersey",
+   "file": "JE.json",
+   "count": 36
+  },
+  {
+   "code": "JM",
+   "name": "Jamaica",
+   "file": "JM.json",
+   "count": 40
+  },
+  {
+   "code": "JP",
+   "name": "Japan",
+   "file": "JP.json",
+   "count": 70
+  },
+  {
+   "code": "KE",
+   "name": "Kenya",
+   "file": "KE.json",
+   "count": 40
+  },
+  {
+   "code": "KH",
+   "name": "Cambodia",
+   "file": "KH.json",
+   "count": 83
+  },
+  {
+   "code": "KI",
+   "name": "Kiribati",
+   "file": "KI.json",
+   "count": 64
+  },
+  {
+   "code": "KM",
+   "name": "Comoros",
+   "file": "KM.json",
+   "count": 20
+  },
+  {
+   "code": "KN",
+   "name": "Saint Kitts and Nevis",
+   "file": "KN.json",
+   "count": 52
+  },
+  {
+   "code": "KR",
+   "name": "South Korea",
+   "file": "KR.json",
+   "count": 70
+  },
+  {
+   "code": "KY",
+   "name": "Cayman Islands",
+   "file": "KY.json",
+   "count": 45
+  },
+  {
+   "code": "KZ",
+   "name": "Kazakhstan",
+   "file": "KZ.json",
+   "count": 52
+  },
+  {
+   "code": "LC",
+   "name": "Saint Lucia",
+   "file": "LC.json",
+   "count": 48
+  },
+  {
+   "code": "LI",
+   "name": "Liechtenstein",
+   "file": "LI.json",
+   "count": 84
+  },
+  {
+   "code": "LR",
+   "name": "Liberia",
+   "file": "LR.json",
+   "count": 44
+  },
+  {
+   "code": "LS",
+   "name": "Lesotho",
+   "file": "LS.json",
+   "count": 43
+  },
+  {
+   "code": "LT",
+   "name": "Lithuania",
+   "file": "LT.json",
+   "count": 56
+  },
+  {
+   "code": "LU",
+   "name": "Luxembourg",
+   "file": "LU.json",
+   "count": 48
+  },
+  {
+   "code": "LV",
+   "name": "Latvia",
+   "file": "LV.json",
+   "count": 190
+  },
+  {
+   "code": "LY",
+   "name": "Libya",
+   "file": "LY.json",
+   "count": 20
+  },
+  {
+   "code": "MA",
+   "name": "Morocco",
+   "file": "MA.json",
+   "count": 44
+  },
+  {
+   "code": "MC",
+   "name": "Monaco",
+   "file": "MC.json",
+   "count": 48
+  },
+  {
+   "code": "MD",
+   "name": "Moldova",
+   "file": "MD.json",
+   "count": 62
+  },
+  {
+   "code": "ME",
+   "name": "Montenegro",
+   "file": "ME.json",
+   "count": 78
+  },
+  {
+   "code": "MF",
+   "name": "Saint Martin",
+   "file": "MF.json",
+   "count": 44
+  },
+  {
+   "code": "MG",
+   "name": "Madagascar",
+   "file": "MG.json",
+   "count": 39
+  },
+  {
+   "code": "MH",
+   "name": "Marshall Islands",
+   "file": "MH.json",
+   "count": 44
+  },
+  {
+   "code": "MK",
+   "name": "North Macedonia",
+   "file": "MK.json",
+   "count": 48
+  },
+  {
+   "code": "ML",
+   "name": "Mali",
+   "file": "ML.json",
+   "count": 56
+  },
+  {
+   "code": "MN",
+   "name": "Mongolia",
+   "file": "MN.json",
+   "count": 54
+  },
+  {
+   "code": "MP",
+   "name": "Northern Mariana Islands",
+   "file": "MP.json",
+   "count": 60
+  },
+  {
+   "code": "MQ",
+   "name": "Martinique",
+   "file": "MQ.json",
+   "count": 52
+  },
+  {
+   "code": "MR",
+   "name": "Mauritania",
+   "file": "MR.json",
+   "count": 16
+  },
+  {
+   "code": "MS",
+   "name": "Montserrat",
+   "file": "MS.json",
+   "count": 48
+  },
+  {
+   "code": "MT",
+   "name": "Malta",
+   "file": "MT.json",
+   "count": 56
+  },
+  {
+   "code": "MW",
+   "name": "Malawi",
+   "file": "MW.json",
+   "count": 43
+  },
+  {
+   "code": "MX",
+   "name": "Mexico",
+   "file": "MX.json",
+   "count": 36
+  },
+  {
+   "code": "MZ",
+   "name": "Mozambique",
+   "file": "MZ.json",
+   "count": 36
+  },
+  {
+   "code": "NA",
+   "name": "Namibia",
+   "file": "NA.json",
+   "count": 51
+  },
+  {
+   "code": "NC",
+   "name": "New Caledonia",
+   "file": "NC.json",
+   "count": 52
+  },
+  {
+   "code": "NE",
+   "name": "Niger",
+   "file": "NE.json",
+   "count": 28
+  },
+  {
+   "code": "NF",
+   "name": "Norfolk Island",
+   "file": "NF.json",
+   "count": 47
+  },
+  {
+   "code": "NG",
+   "name": "Nigeria",
+   "file": "NG.json",
+   "count": 39
+  },
+  {
+   "code": "NI",
+   "name": "Nicaragua",
+   "file": "NI.json",
+   "count": 72
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "file": "NL.json",
+   "count": 44
+  },
+  {
+   "code": "NO",
+   "name": "Norway",
+   "file": "NO.json",
+   "count": 51
+  },
+  {
+   "code": "NR",
+   "name": "Nauru",
+   "file": "NR.json",
+   "count": 52
+  },
+  {
+   "code": "NU",
+   "name": "Niue",
+   "file": "NU.json",
+   "count": 36
+  },
+  {
+   "code": "NZ",
+   "name": "New Zealand",
+   "file": "NZ.json",
+   "count": 44
+  },
+  {
+   "code": "PA",
+   "name": "Panama",
+   "file": "PA.json",
+   "count": 55
+  },
+  {
+   "code": "PE",
+   "name": "Peru",
+   "file": "PE.json",
+   "count": 68
+  },
+  {
+   "code": "PF",
+   "name": "French Polynesia",
+   "file": "PF.json",
+   "count": 64
+  },
+  {
+   "code": "PG",
+   "name": "Papua New Guinea",
+   "file": "PG.json",
+   "count": 44
+  },
+  {
+   "code": "PH",
+   "name": "Philippines",
+   "file": "PH.json",
+   "count": 72
+  },
+  {
+   "code": "PL",
+   "name": "Poland",
+   "file": "PL.json",
+   "count": 56
+  },
+  {
+   "code": "PM",
+   "name": "Saint Pierre and Miquelon",
+   "file": "PM.json",
+   "count": 44
+  },
+  {
+   "code": "PN",
+   "name": "Pitcairn Islands",
+   "file": "PN.json",
+   "count": 28
+  },
+  {
+   "code": "PR",
+   "name": "Puerto Rico",
+   "file": "PR.json",
+   "count": 84
+  },
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "file": "PT.json",
+   "count": 56
+  },
+  {
+   "code": "PW",
+   "name": "Palau",
+   "file": "PW.json",
+   "count": 44
+  },
+  {
+   "code": "PY",
+   "name": "Paraguay",
+   "file": "PY.json",
+   "count": 48
+  },
+  {
+   "code": "RO",
+   "name": "Romania",
+   "file": "RO.json",
+   "count": 67
+  },
+  {
+   "code": "RS",
+   "name": "Serbia",
+   "file": "RS.json",
+   "count": 43
+  },
+  {
+   "code": "RU",
+   "name": "Russia",
+   "file": "RU.json",
+   "count": 52
+  },
+  {
+   "code": "RW",
+   "name": "Rwanda",
+   "file": "RW.json",
+   "count": 52
+  },
+  {
+   "code": "SB",
+   "name": "Solomon Islands",
+   "file": "SB.json",
+   "count": 36
+  },
+  {
+   "code": "SC",
+   "name": "Seychelles",
+   "file": "SC.json",
+   "count": 52
+  },
+  {
+   "code": "SD",
+   "name": "Sudan",
+   "file": "SD.json",
+   "count": 16
+  },
+  {
+   "code": "SE",
+   "name": "Sweden",
+   "file": "SE.json",
+   "count": 64
+  },
+  {
+   "code": "SG",
+   "name": "Singapore",
+   "file": "SG.json",
+   "count": 36
+  },
+  {
+   "code": "SH",
+   "name": "Saint Helena, Ascension and Tristan da Cunha",
+   "file": "SH.json",
+   "count": 31
+  },
+  {
+   "code": "SI",
+   "name": "Slovenia",
+   "file": "SI.json",
+   "count": 76
+  },
+  {
+   "code": "SJ",
+   "name": "Svalbard and Jan Mayen",
+   "file": "SJ.json",
+   "count": 47
+  },
+  {
+   "code": "SK",
+   "name": "Slovakia",
+   "file": "SK.json",
+   "count": 60
+  },
+  {
+   "code": "SL",
+   "name": "Sierra Leone",
+   "file": "SL.json",
+   "count": 36
+  },
+  {
+   "code": "SM",
+   "name": "San Marino",
+   "file": "SM.json",
+   "count": 72
+  },
+  {
+   "code": "SN",
+   "name": "Senegal",
+   "file": "SN.json",
+   "count": 36
+  },
+  {
+   "code": "SO",
+   "name": "Somalia",
+   "file": "SO.json",
+   "count": 16
+  },
+  {
+   "code": "SR",
+   "name": "Suriname",
+   "file": "SR.json",
+   "count": 76
+  },
+  {
+   "code": "SS",
+   "name": "South Sudan",
+   "file": "SS.json",
+   "count": 48
+  },
+  {
+   "code": "ST",
+   "name": "São Tomé and Príncipe",
+   "file": "ST.json",
+   "count": 32
+  },
+  {
+   "code": "SV",
+   "name": "El Salvador",
+   "file": "SV.json",
+   "count": 44
+  },
+  {
+   "code": "SX",
+   "name": "Sint Maarten",
+   "file": "SX.json",
+   "count": 56
+  },
+  {
+   "code": "SY",
+   "name": "Syria",
+   "file": "SY.json",
+   "count": 35
+  },
+  {
+   "code": "SZ",
+   "name": "Eswatini",
+   "file": "SZ.json",
+   "count": 40
+  },
+  {
+   "code": "TC",
+   "name": "Turks and Caicos Islands",
+   "file": "TC.json",
+   "count": 44
+  },
+  {
+   "code": "TD",
+   "name": "Chad",
+   "file": "TD.json",
+   "count": 36
+  },
+  {
+   "code": "TG",
+   "name": "Togo",
+   "file": "TG.json",
+   "count": 44
+  },
+  {
+   "code": "TK",
+   "name": "Tokelau",
+   "file": "TK.json",
+   "count": 44
+  },
+  {
+   "code": "TN",
+   "name": "Tunisia",
+   "file": "TN.json",
+   "count": 32
+  },
+  {
+   "code": "TO",
+   "name": "Tonga",
+   "file": "TO.json",
+   "count": 44
+  },
+  {
+   "code": "TR",
+   "name": "Türkiye",
+   "file": "TR.json",
+   "count": 55
+  },
+  {
+   "code": "TT",
+   "name": "Trinidad and Tobago",
+   "file": "TT.json",
+   "count": 47
+  },
+  {
+   "code": "TV",
+   "name": "Tuvalu",
+   "file": "TV.json",
+   "count": 40
+  },
+  {
+   "code": "TZ",
+   "name": "Tanzania",
+   "file": "TZ.json",
+   "count": 52
+  },
+  {
+   "code": "UA",
+   "name": "Ukraine",
+   "file": "UA.json",
+   "count": 44
+  },
+  {
+   "code": "UG",
+   "name": "Uganda",
+   "file": "UG.json",
+   "count": 48
+  },
+  {
+   "code": "US",
+   "name": "United States",
+   "file": "US.json",
+   "count": 44
+  },
+  {
+   "code": "UY",
+   "name": "Uruguay",
+   "file": "UY.json",
+   "count": 60
+  },
+  {
+   "code": "VA",
+   "name": "Vatican City",
+   "file": "VA.json",
+   "count": 60
+  },
+  {
+   "code": "VC",
+   "name": "Saint Vincent and the Grenadines",
+   "file": "VC.json",
+   "count": 48
+  },
+  {
+   "code": "VE",
+   "name": "Venezuela",
+   "file": "VE.json",
+   "count": 135
+  },
+  {
+   "code": "VG",
+   "name": "British Virgin Islands",
+   "file": "VG.json",
+   "count": 55
+  },
+  {
+   "code": "VI",
+   "name": "United States Virgin Islands",
+   "file": "VI.json",
+   "count": 71
+  },
+  {
+   "code": "VN",
+   "name": "Vietnam",
+   "file": "VN.json",
+   "count": 16
+  },
+  {
+   "code": "VU",
+   "name": "Vanuatu",
+   "file": "VU.json",
+   "count": 56
+  },
+  {
+   "code": "WF",
+   "name": "Wallis and Futuna",
+   "file": "WF.json",
+   "count": 56
+  },
+  {
+   "code": "WS",
+   "name": "Samoa",
+   "file": "WS.json",
+   "count": 44
+  },
+  {
+   "code": "YE",
+   "name": "Yemen",
+   "file": "YE.json",
+   "count": 20
+  },
+  {
+   "code": "ZA",
+   "name": "South Africa",
+   "file": "ZA.json",
+   "count": 49
+  },
+  {
+   "code": "ZM",
+   "name": "Zambia",
+   "file": "ZM.json",
+   "count": 64
+  },
+  {
+   "code": "ZW",
+   "name": "Zimbabwe",
+   "file": "ZW.json",
+   "count": 52
+  }
+ ]
+}
